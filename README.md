@@ -17,3 +17,7 @@ A complete OS memory management simulator including:
 - Pure HTML + CSS + JS
 - No backend required
 - Fully interactive simulation
+
+
+## Additional Documentation
+- [Collaborative Learning Platform Architecture](COLLABORATIVE_LEARNING_ARCHITECTURE.md)
